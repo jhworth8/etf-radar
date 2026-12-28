@@ -1,11 +1,11 @@
 {
- "made": "2026-12-28 12:41 UTC",
- "version": 15,
+ "made": "2026-12-28 14:20 UTC",
+ "version": 16,
  "newest": "2026-12-24",
  "days": {
   "SEQ": 27,
   "POMG": 19,
-  "WSMD": 19,
+  "WSMD": 20,
   "GRNJ": 19,
   "GRNY": 19,
   "AKRE": 20,
@@ -193,14 +193,14 @@
  "summary": {
   "day": "2026-12-24",
   "date": "Thursday, December 24, 2026",
-  "title": "6 of 72 funds traded so far",
+  "title": "6 of 73 funds traded so far",
   "lines": [
    "TOGA bought 21.0% more Amer Sports: $787K.",
    "LAZR sold 62.4% of its Tower Semiconductor: $451K, its 8th sale since Dec 2.",
    "MMSC sold all its Viper Energy: $253K.",
    "GQGG and GQGU both bought American Express, $564K together.",
    "Brookfield Renewable got a new security ID. Nobody bought or sold.",
-   "The files of 8 funds weren\u2019t in."
+   "The files of 7 funds weren\u2019t in."
   ],
   "link": "https://etf-radar-qpoqv.web.app/day/2026-12-24.html"
  },
@@ -3305,5 +3305,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "79a23bf42a486e28"
+ "from": "fa1fb446eb1fc86b"
 }
