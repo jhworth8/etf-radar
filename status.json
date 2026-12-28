@@ -1,6 +1,6 @@
 {
- "made": "2026-12-28 14:20 UTC",
- "version": 16,
+ "made": "2026-12-28 15:40 UTC",
+ "version": 17,
  "newest": "2026-12-24",
  "days": {
   "SEQ": 27,
@@ -3305,5 +3305,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "fa1fb446eb1fc86b"
+ "from": "a12acfbe88905275"
 }
