@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:36 UTC",
+ "made": "2026-12-28 12:09 UTC",
  "version": 15,
  "newest": "2026-12-24",
  "days": {
@@ -31,19 +31,19 @@
   "TMFS": 4,
   "OAKL": 3,
   "IOPP": 30,
-  "CGGR": 3,
+  "CGGR": 4,
   "CGDV": 3,
-  "CGUS": 3,
-  "CGGG": 3,
-  "CGVV": 3,
-  "CGMM": 3,
-  "CGCV": 3,
-  "CGDG": 3,
-  "CGGO": 3,
-  "CGXU": 3,
-  "CGIE": 3,
-  "CGIC": 3,
-  "CGNG": 3,
+  "CGUS": 4,
+  "CGGG": 4,
+  "CGVV": 4,
+  "CGMM": 4,
+  "CGCV": 4,
+  "CGDG": 4,
+  "CGGO": 4,
+  "CGXU": 4,
+  "CGIE": 4,
+  "CGIC": 4,
+  "CGNG": 4,
   "PCLG": 3,
   "PCLC": 3,
   "PCSG": 3,
@@ -52,12 +52,12 @@
   "AGQI": 3,
   "EMLP": 3,
   "EIPX": 3,
-  "QLTY": 2,
-  "QLTI": 2,
-  "DRES": 2,
-  "KWH": 2,
-  "GMOV": 2,
-  "GMOI": 2,
+  "QLTY": 3,
+  "QLTI": 3,
+  "DRES": 3,
+  "KWH": 3,
+  "GMOV": 3,
+  "GMOI": 3,
   "CWS": 3,
   "HVAC": 3,
   "GK": 3,
@@ -191,15 +191,18 @@
   "MFVL"
  ],
  "summary": {
-  "day": "2026-12-23",
-  "date": "Wednesday, December 23, 2026",
-  "title": "11 of 66 funds traded",
+  "day": "2026-12-24",
+  "date": "Thursday, December 24, 2026",
+  "title": "6 of 67 funds traded so far",
   "lines": [
-   "TOGA sold all its Wingstop: $6.3M.",
-   "TMFG opened a position in Nvidia, after it fell 18% in a month: $6.5M.",
-   "TMFM opened a position in AutoZone: $2.7M."
+   "TOGA bought 21.0% more Amer Sports: $787K.",
+   "LAZR sold 62.4% of its Tower Semiconductor: $451K, its 8th sale since Dec 2.",
+   "MMSC sold all its Viper Energy: $253K.",
+   "GQGG and GQGU both bought American Express, $564K together.",
+   "Brookfield Renewable got a new security ID. Nobody bought or sold.",
+   "The files of 13 funds weren\u2019t in."
   ],
-  "link": "https://etf-radar-qpoqv.web.app/day/2026-12-23.html"
+  "link": "https://etf-radar-qpoqv.web.app/day/2026-12-24.html"
  },
  "pages": [
   "404.html",
@@ -3302,5 +3305,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "ea9032fb927040fd"
+ "from": "e14f715bb3bae06d"
 }
