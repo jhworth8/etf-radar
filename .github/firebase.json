@@ -1,0 +1,19 @@
+{
+ "site": "etf-radar-qpoqv",
+ "provider": "//iam.googleapis.com/projects/260839735403/locations/global/workloadIdentityPools/github/providers/page-job",
+ "account": "page-job@etf-radar-qpoqv.iam.gserviceaccount.com",
+ "config": {
+  "headers": [
+   {
+    "glob": "**",
+    "headers": {
+     "Cache-Control": "public, max-age=600",
+     "Content-Security-Policy": "frame-ancestors 'none'",
+     "Permissions-Policy": "camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+     "Referrer-Policy": "strict-origin-when-cross-origin",
+     "X-Content-Type-Options": "nosniff"
+    }
+   }
+  ]
+ }
+}
