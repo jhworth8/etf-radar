@@ -1,5 +1,5 @@
 {
- "made": "2026-12-29 12:08 UTC",
+ "made": "2026-12-29 12:41 UTC",
  "version": 19,
  "newest": "2026-12-28",
  "days": {
@@ -14,7 +14,7 @@
   "PINK": 31,
   "TOGA": 20,
   "EQTY": 8,
-  "OAKM": 7,
+  "OAKM": 8,
   "BAFE": 509,
   "GQGU": 369,
   "FPAG": 497,
@@ -22,14 +22,14 @@
   "BASV": 387,
   "BAIV": 212,
   "GQGG": 27,
-  "OAKI": 5,
-  "OAKG": 5,
+  "OAKI": 6,
+  "OAKG": 6,
   "JGRW": 5,
   "JQTY": 5,
   "TMFG": 5,
   "TMFM": 5,
   "TMFS": 5,
-  "OAKL": 4,
+  "OAKL": 5,
   "IOPP": 31,
   "CGGR": 5,
   "CGDV": 5,
@@ -193,14 +193,14 @@
  "summary": {
   "day": "2026-12-28",
   "date": "Monday, December 28, 2026",
-  "title": "11 of 75 funds traded so far",
+  "title": "11 of 79 funds traded so far",
   "lines": [
    "CWS sold all its American Water Works: $5.1M.",
    "CWS opened a position in UFP Technologies: $4.3M.",
    "CWS opened a position in United States Lime & Minerals: $4.3M.",
    "GQGG and GQGU both bought American Express, $735K together.",
    "Brookfield Renewable Partners got a new security ID. Nobody bought or sold. 1 other stock changed like that too.",
-   "The files of 5 funds weren\u2019t in."
+   "The file of 1 fund wasn\u2019t in."
   ],
   "link": "https://etf-radar-qpoqv.web.app/day/2026-12-28.html"
  },
@@ -3309,5 +3309,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "bffa46925127715e"
+ "from": "e44510deef22525b"
 }
