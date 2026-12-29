@@ -1,5 +1,5 @@
 {
- "made": "2026-12-29 11:35 UTC",
+ "made": "2026-12-29 12:08 UTC",
  "version": 19,
  "newest": "2026-12-28",
  "days": {
@@ -31,19 +31,19 @@
   "TMFS": 5,
   "OAKL": 4,
   "IOPP": 31,
-  "CGGR": 4,
-  "CGDV": 4,
-  "CGUS": 4,
-  "CGGG": 4,
-  "CGVV": 4,
-  "CGMM": 4,
-  "CGCV": 4,
-  "CGDG": 4,
-  "CGGO": 4,
-  "CGXU": 4,
-  "CGIE": 4,
-  "CGIC": 4,
-  "CGNG": 4,
+  "CGGR": 5,
+  "CGDV": 5,
+  "CGUS": 5,
+  "CGGG": 5,
+  "CGVV": 5,
+  "CGMM": 5,
+  "CGCV": 5,
+  "CGDG": 5,
+  "CGGO": 5,
+  "CGXU": 5,
+  "CGIE": 5,
+  "CGIC": 5,
+  "CGNG": 5,
   "PCLG": 4,
   "PCLC": 4,
   "PCSG": 4,
@@ -52,12 +52,12 @@
   "AGQI": 4,
   "EMLP": 4,
   "EIPX": 4,
-  "QLTY": 3,
-  "QLTI": 3,
-  "DRES": 3,
-  "KWH": 3,
-  "GMOV": 3,
-  "GMOI": 3,
+  "QLTY": 4,
+  "QLTI": 4,
+  "DRES": 4,
+  "KWH": 4,
+  "GMOV": 4,
+  "GMOI": 4,
   "CWS": 4,
   "HVAC": 4,
   "GK": 4,
@@ -191,18 +191,18 @@
   "MFVL"
  ],
  "summary": {
-  "day": "2026-12-24",
-  "date": "Thursday, December 24, 2026",
-  "title": "6 of 73 funds traded",
+  "day": "2026-12-28",
+  "date": "Monday, December 28, 2026",
+  "title": "11 of 75 funds traded so far",
   "lines": [
-   "TOGA bought 21.0% more Amer Sports: $787K.",
-   "LAZR sold 62.4% of its Tower Semiconductor: $451K, its 8th sale since Dec 2.",
-   "MMSC sold all its Viper Energy: $253K.",
-   "GQGG and GQGU both bought American Express, $564K together.",
-   "Brookfield Renewable Partners got a new security ID. Nobody bought or sold.",
-   "The files of 7 funds weren\u2019t in."
+   "CWS sold all its American Water Works: $5.1M.",
+   "CWS opened a position in UFP Technologies: $4.3M.",
+   "CWS opened a position in United States Lime & Minerals: $4.3M.",
+   "GQGG and GQGU both bought American Express, $735K together.",
+   "Brookfield Renewable Partners got a new security ID. Nobody bought or sold. 1 other stock changed like that too.",
+   "The files of 5 funds weren\u2019t in."
   ],
-  "link": "https://etf-radar-qpoqv.web.app/day/2026-12-24.html"
+  "link": "https://etf-radar-qpoqv.web.app/day/2026-12-28.html"
  },
  "pages": [
   "404.html",
@@ -3309,5 +3309,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "c824750cdf5e4c43"
+ "from": "bffa46925127715e"
 }
