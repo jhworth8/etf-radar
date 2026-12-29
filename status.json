@@ -1,5 +1,5 @@
 {
- "made": "2026-12-29 06:33 UTC",
+ "made": "2026-12-29 07:37 UTC",
  "version": 19,
  "newest": "2026-12-28",
  "days": {
@@ -10,7 +10,7 @@
   "GRNY": 20,
   "AKRE": 21,
   "AOTG": 20,
-  "RUNN": 19,
+  "RUNN": 20,
   "PINK": 31,
   "TOGA": 20,
   "EQTY": 8,
@@ -70,7 +70,7 @@
   "PSIL": 3,
   "CAML": 3,
   "CSMD": 3,
-  "GABF": 1,
+  "GABF": 2,
   "GCAD": 1,
   "GGRW": 1,
   "GGTL": 1,
@@ -3308,5 +3308,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "46bfb4790a77b977"
+ "from": "0376b2b6d626b63d"
 }
