@@ -1,5 +1,5 @@
 {
- "made": "2026-12-29 07:37 UTC",
+ "made": "2026-12-29 08:09 UTC",
  "version": 19,
  "newest": "2026-12-28",
  "days": {
@@ -71,12 +71,12 @@
   "CAML": 3,
   "CSMD": 3,
   "GABF": 2,
-  "GCAD": 1,
-  "GGRW": 1,
-  "GGTL": 1,
-  "GOLS": 1,
-  "LOPP": 1,
-  "KDVD": 1,
+  "GCAD": 2,
+  "GGRW": 2,
+  "GGTL": 2,
+  "GOLS": 2,
+  "LOPP": 2,
+  "KDVD": 2,
   "VOLT": 59,
   "NASA": 59,
   "CANC": 59,
@@ -3308,5 +3308,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "0376b2b6d626b63d"
+ "from": "cc01781509f8384d"
 }
