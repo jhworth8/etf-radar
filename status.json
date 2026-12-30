@@ -1,11 +1,11 @@
 {
- "made": "2026-12-30 12:32 UTC",
+ "made": "2026-12-30 13:05 UTC",
  "version": 19,
  "newest": "2026-12-29",
  "days": {
   "SEQ": 29,
   "POMG": 21,
-  "WSMD": 21,
+  "WSMD": 22,
   "GRNJ": 21,
   "GRNY": 21,
   "AKRE": 22,
@@ -14,7 +14,7 @@
   "PINK": 32,
   "TOGA": 21,
   "EQTY": 9,
-  "OAKM": 8,
+  "OAKM": 9,
   "BAFE": 510,
   "GQGU": 370,
   "FPAG": 498,
@@ -22,14 +22,14 @@
   "BASV": 388,
   "BAIV": 213,
   "GQGG": 28,
-  "OAKI": 6,
-  "OAKG": 6,
+  "OAKI": 7,
+  "OAKG": 7,
   "JGRW": 6,
   "JQTY": 6,
   "TMFG": 6,
   "TMFM": 6,
   "TMFS": 6,
-  "OAKL": 5,
+  "OAKL": 6,
   "IOPP": 32,
   "CGGR": 6,
   "CGDV": 6,
@@ -193,13 +193,12 @@
  "summary": {
   "day": "2026-12-29",
   "date": "Tuesday, December 29, 2026",
-  "title": "12 of 75 funds traded so far",
+  "title": "12 of 80 funds traded",
   "lines": [
    "CANC bought 38.0% more Amgen: $1.2M.",
    "CGDV sold 20.7% of its Applied Materials: $136.3M.",
    "CGDV bought 42.9% more Constellation Energy, after it rose 16% in a month: $90.6M.",
-   "GQGU bought $504K of Nvidia, and CGDV sold $20.7M.",
-   "The files of 5 funds weren\u2019t in."
+   "GQGU bought $504K of Nvidia, and CGDV sold $20.7M."
   ],
   "link": "https://etf-radar-qpoqv.web.app/day/2026-12-29.html"
  },
@@ -3309,5 +3308,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "0d6dedc6fad8e45a"
+ "from": "b8b85fc12adb9cb9"
 }
