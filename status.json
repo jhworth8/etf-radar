@@ -1,5 +1,5 @@
 {
- "made": "2026-12-30 09:49 UTC",
+ "made": "2026-12-30 10:54 UTC",
  "version": 19,
  "newest": "2026-12-29",
  "days": {
@@ -47,11 +47,11 @@
   "PCLG": 5,
   "PCLC": 5,
   "PCSG": 5,
-  "WCMI": 4,
-  "WCME": 4,
-  "AGQI": 4,
-  "EMLP": 4,
-  "EIPX": 4,
+  "WCMI": 5,
+  "WCME": 5,
+  "AGQI": 5,
+  "EMLP": 5,
+  "EIPX": 5,
   "QLTY": 4,
   "QLTI": 4,
   "DRES": 4,
@@ -63,10 +63,10 @@
   "GK": 5,
   "RGEF": 5,
   "RSMC": 5,
-  "WCMG": 3,
-  "ILDR": 3,
-  "MMSC": 3,
-  "FPWR": 3,
+  "WCMG": 4,
+  "ILDR": 4,
+  "MMSC": 4,
+  "FPWR": 4,
   "PSIL": 4,
   "CAML": 4,
   "CSMD": 4,
@@ -3309,5 +3309,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "a468b7d33a2ebada"
+ "from": "532b87132c94cf17"
 }
