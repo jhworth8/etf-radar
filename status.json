@@ -1,5 +1,5 @@
 {
- "made": "2026-12-30 12:00 UTC",
+ "made": "2026-12-30 12:32 UTC",
  "version": 19,
  "newest": "2026-12-29",
  "days": {
@@ -31,19 +31,19 @@
   "TMFS": 6,
   "OAKL": 5,
   "IOPP": 32,
-  "CGGR": 5,
-  "CGDV": 5,
-  "CGUS": 5,
-  "CGGG": 5,
-  "CGVV": 5,
-  "CGMM": 5,
-  "CGCV": 5,
-  "CGDG": 5,
-  "CGGO": 5,
-  "CGXU": 5,
-  "CGIE": 5,
-  "CGIC": 5,
-  "CGNG": 5,
+  "CGGR": 6,
+  "CGDV": 6,
+  "CGUS": 6,
+  "CGGG": 6,
+  "CGVV": 6,
+  "CGMM": 6,
+  "CGCV": 6,
+  "CGDG": 6,
+  "CGGO": 6,
+  "CGXU": 6,
+  "CGIE": 6,
+  "CGIC": 6,
+  "CGNG": 6,
   "PCLG": 5,
   "PCLC": 5,
   "PCSG": 5,
@@ -52,12 +52,12 @@
   "AGQI": 5,
   "EMLP": 5,
   "EIPX": 5,
-  "QLTY": 4,
-  "QLTI": 4,
-  "DRES": 4,
-  "KWH": 4,
-  "GMOV": 4,
-  "GMOI": 4,
+  "QLTY": 5,
+  "QLTI": 5,
+  "DRES": 5,
+  "KWH": 5,
+  "GMOV": 5,
+  "GMOI": 5,
   "CWS": 5,
   "HVAC": 5,
   "GK": 5,
@@ -191,17 +191,17 @@
   "MFVL"
  ],
  "summary": {
-  "day": "2026-12-28",
-  "date": "Monday, December 28, 2026",
-  "title": "11 of 80 funds traded",
+  "day": "2026-12-29",
+  "date": "Tuesday, December 29, 2026",
+  "title": "12 of 75 funds traded so far",
   "lines": [
-   "CWS sold all its American Water Works: $5.1M.",
-   "CWS opened a position in UFP Technologies: $4.3M.",
-   "CWS opened a position in United States Lime & Minerals: $4.3M.",
-   "GQGG and GQGU both bought American Express, $735K together.",
-   "Brookfield Renewable Partners got a new security ID. Nobody bought or sold. 1 other stock changed like that too."
+   "CANC bought 38.0% more Amgen: $1.2M.",
+   "CGDV sold 20.7% of its Applied Materials: $136.3M.",
+   "CGDV bought 42.9% more Constellation Energy, after it rose 16% in a month: $90.6M.",
+   "GQGU bought $504K of Nvidia, and CGDV sold $20.7M.",
+   "The files of 5 funds weren\u2019t in."
   ],
-  "link": "https://etf-radar-qpoqv.web.app/day/2026-12-28.html"
+  "link": "https://etf-radar-qpoqv.web.app/day/2026-12-29.html"
  },
  "pages": [
   "404.html",
@@ -3309,5 +3309,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "adfbd9ba16fd199b"
+ "from": "0d6dedc6fad8e45a"
 }
