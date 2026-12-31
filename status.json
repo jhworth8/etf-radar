@@ -1,7 +1,7 @@
 {
- "made": "2026-12-30 21:42 UTC",
+ "made": "2026-12-31 01:57 UTC",
  "version": 19,
- "newest": "2026-12-29",
+ "newest": "2026-12-30",
  "days": {
   "SEQ": 29,
   "POMG": 21,
@@ -44,9 +44,9 @@
   "CGIE": 6,
   "CGIC": 6,
   "CGNG": 6,
-  "PCLG": 5,
-  "PCLC": 5,
-  "PCSG": 5,
+  "PCLG": 6,
+  "PCLC": 6,
+  "PCSG": 6,
   "WCMI": 5,
   "WCME": 5,
   "AGQI": 5,
@@ -714,6 +714,7 @@
   "day/2026-12-24.html",
   "day/2026-12-28.html",
   "day/2026-12-29.html",
+  "day/2026-12-30.html",
   "evidence.html",
   "fund/AGQI.html",
   "fund/AKRE.html",
@@ -3308,5 +3309,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "b8b85fc12adb9cb9"
+ "from": "5c6159c681bec2d9"
 }
