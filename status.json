@@ -1,11 +1,11 @@
 {
- "made": "2026-12-31 12:34 UTC",
+ "made": "2026-12-31 13:07 UTC",
  "version": 19,
  "newest": "2026-12-30",
  "days": {
   "SEQ": 30,
   "POMG": 22,
-  "WSMD": 22,
+  "WSMD": 23,
   "GRNJ": 22,
   "GRNY": 22,
   "AKRE": 23,
@@ -31,19 +31,19 @@
   "TMFS": 7,
   "OAKL": 7,
   "IOPP": 33,
-  "CGGR": 6,
-  "CGDV": 6,
-  "CGUS": 6,
-  "CGGG": 6,
-  "CGVV": 6,
-  "CGMM": 6,
-  "CGCV": 6,
-  "CGDG": 6,
-  "CGGO": 6,
-  "CGXU": 6,
-  "CGIE": 6,
-  "CGIC": 6,
-  "CGNG": 6,
+  "CGGR": 7,
+  "CGDV": 7,
+  "CGUS": 7,
+  "CGGG": 7,
+  "CGVV": 7,
+  "CGMM": 7,
+  "CGCV": 7,
+  "CGDG": 7,
+  "CGGO": 7,
+  "CGXU": 7,
+  "CGIE": 7,
+  "CGIC": 7,
+  "CGNG": 7,
   "PCLG": 6,
   "PCLC": 6,
   "PCSG": 6,
@@ -191,16 +191,16 @@
   "MFVL"
  ],
  "summary": {
-  "day": "2026-12-29",
-  "date": "Tuesday, December 29, 2026",
-  "title": "12 of 80 funds traded",
+  "day": "2026-12-30",
+  "date": "Wednesday, December 30, 2026",
+  "title": "11 of 80 funds traded",
   "lines": [
-   "CANC bought 38.0% more Amgen: $1.2M.",
-   "CGDV sold 20.7% of its Applied Materials: $136.3M.",
-   "CGDV bought 42.9% more Constellation Energy, after it rose 16% in a month: $90.6M.",
-   "GQGU bought $504K of Nvidia, and CGDV sold $20.7M."
+   "CGGO opened a position in Natera: $49.0M.",
+   "CGGO bought 25.7% more Anthropic, after it rose 41% in a month: $42.9M.",
+   "CGGO bought 14.2% more Meta Platforms: $38.8M.",
+   "CGGO and TOLL both sold Vertex Pharmaceuticals, $9.1M together."
   ],
-  "link": "https://etf-radar-qpoqv.web.app/day/2026-12-29.html"
+  "link": "https://etf-radar-qpoqv.web.app/day/2026-12-30.html"
  },
  "pages": [
   "404.html",
@@ -3309,5 +3309,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "22d2c1970e064ca8"
+ "from": "3ad26776fb5490e4"
 }
