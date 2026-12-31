@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 05:34 UTC",
+ "made": "2026-12-31 06:07 UTC",
  "version": 19,
  "newest": "2026-12-30",
  "days": {
@@ -13,7 +13,7 @@
   "RUNN": 21,
   "PINK": 33,
   "TOGA": 22,
-  "EQTY": 9,
+  "EQTY": 10,
   "OAKM": 9,
   "BAFE": 511,
   "GQGU": 371,
@@ -3309,5 +3309,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "33e58cf5b58cb132"
+ "from": "8db8ced55c12a5ab"
 }
