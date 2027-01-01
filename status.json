@@ -1,5 +1,5 @@
 {
- "made": "2027-01-01 08:40 UTC",
+ "made": "2027-01-01 09:44 UTC",
  "version": 19,
  "newest": "2026-12-31",
  "days": {
@@ -61,8 +61,8 @@
   "CWS": 7,
   "HVAC": 7,
   "GK": 7,
-  "RGEF": 6,
-  "RSMC": 6,
+  "RGEF": 7,
+  "RSMC": 7,
   "WCMG": 5,
   "ILDR": 5,
   "MMSC": 5,
@@ -3320,5 +3320,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "c9b8b9ee1ecd8de5"
+ "from": "a7b4143309a02e19"
 }
