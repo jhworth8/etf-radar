@@ -1,5 +1,5 @@
 {
- "made": "2027-01-01 12:58 UTC",
+ "made": "2027-01-01 19:41 UTC",
  "version": 19,
  "newest": "2026-12-31",
  "days": {
@@ -11,7 +11,7 @@
   "AKRE": 24,
   "AOTG": 23,
   "RUNN": 23,
-  "PINK": 33,
+  "PINK": 34,
   "TOGA": 23,
   "EQTY": 11,
   "OAKM": 10,
@@ -30,7 +30,7 @@
   "TMFM": 8,
   "TMFS": 8,
   "OAKL": 7,
-  "IOPP": 33,
+  "IOPP": 34,
   "CGGR": 7,
   "CGDV": 7,
   "CGUS": 7,
@@ -3320,5 +3320,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "cbe13235f19764f9"
+ "from": "7f18f540eafddf37"
 }
