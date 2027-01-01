@@ -1,5 +1,5 @@
 {
- "made": "2027-01-01 08:07 UTC",
+ "made": "2027-01-01 08:40 UTC",
  "version": 19,
  "newest": "2026-12-31",
  "days": {
@@ -10,7 +10,7 @@
   "GRNY": 23,
   "AKRE": 24,
   "AOTG": 23,
-  "RUNN": 22,
+  "RUNN": 23,
   "PINK": 33,
   "TOGA": 23,
   "EQTY": 11,
@@ -3320,5 +3320,5 @@
   "versus.html",
   "yours.html"
  ],
- "from": "b9fd0d673f219a62"
+ "from": "c9b8b9ee1ecd8de5"
 }
